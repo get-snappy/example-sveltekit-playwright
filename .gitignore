@@ -1,0 +1,7 @@
+node_modules/
+.svelte-kit/
+build/
+.snappy-dry-run/
+test-results/
+playwright-report/
+get-snappy.log

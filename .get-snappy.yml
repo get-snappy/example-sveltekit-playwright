@@ -1,0 +1,4 @@
+test_command: "npx playwright test"
+browsers:
+  - "chrome"
+local_dist_dir: "build"
